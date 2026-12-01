@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+build/
+next-env.d.ts
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local SQLite database files
+*.db
+*.db-wal
+*.db-shm
+
+# TypeScript & test artifacts
+*.tsbuildinfo
+coverage/
